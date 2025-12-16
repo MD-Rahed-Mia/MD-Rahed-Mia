@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on [Food Verse](https://www.foodversedelivery.com/)
 
-- 🌱 I’m currently learning **C#**
+- 🌱 I’m currently learning **KOTLIN AND JETPACK COMPOSE**
 
 - 👨‍💻 All of my projects are available at [https://md-rahed.vercel.app/](https://md-rahed.vercel.app/)
 
